@@ -56,6 +56,12 @@ final class Fields
             $field['expose'] = $definition['_expose'];
         }
 
+        // Champ obligatoire, transmis à qui lit les champs normalisés (Bob refuse de publier une fiche sans lui).
+        // Ni l'éditeur ni le rendu ne l'appliquent.
+        if (!empty($definition['_required'])) {
+            $field['required'] = true;
+        }
+
         if ($type === 'group') {
             // Composant chargé par !load : son _id vient de sa structure.
             $field['id'] = $definition['_id'];

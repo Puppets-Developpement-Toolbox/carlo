@@ -118,7 +118,7 @@ section's template, never loaded twice.
 for an element. Output of `Fields::field($key, $definition)`:
 
 ```php
-['type', 'label', 'help'?, 'default']
+['type', 'label', 'help'?, 'expose'?, 'required'? (true when _required), 'default']
  + group:     ['id' => '<component _id>', 'fields']
  + repeater:  ['fields', 'min' => _min ?? _times ?? 0, 'max' => _max ?? _times ?? null, 'add_button']
  + choices:   ['choices', 'multi']
